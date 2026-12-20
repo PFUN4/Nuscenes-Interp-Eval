@@ -93,6 +93,11 @@ Each script's docstring states its inputs, its outputs, and, where it tests a hy
 is read. Bootstrap seeds are fixed in the scripts. Run order follows the dependencies stated in each docstring; most
 experiments need only the inputs above and the tracker outputs they produce.
 
+## License
+
+MIT (see `LICENSE`). Third-party trackers, TrackEval and the nuScenes devkit keep their own licenses and are not
+included here; nuScenes data is subject to the nuScenes terms of use.
+
 ## Citation
 
 To be added when the paper is published.

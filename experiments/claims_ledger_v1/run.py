@@ -210,6 +210,7 @@ for w, v, src in LEDGER:
     dec = len(wv.split('.')[1]) if '.' in wv else 0; ok_val = abs(round(v, dec) - float(wv)) < 1e-9 or abs(v - float(wv)) <= 0.5*10**-dec + 1e-9
     ok_txt = TEX is None or re.search(r'(?<![\d.])' + re.escape(w) + r'(?![\d])', flat) is not None
     if not (ok_val and ok_txt): bad += 1; print('FAIL %-7s derived %.4f  in_text=%s  (%s)' % (w, v, ok_txt, src))
+if TEX is not None and ('%d numbers' % len(LEDGER)) not in flat: bad += 1; print('FAIL ledger count: text must state %d numbers' % len(LEDGER))
 for w, s in EXTERNAL.items():
     if TEX is not None and w not in flat: print('EXTERNAL not in text:', w, s)
 (RES/'claims_ledger_v1').mkdir(exist_ok=True)

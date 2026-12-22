@@ -18,9 +18,9 @@ change to the installed devkit at run time.
 | Folder | Contents |
 |---|---|
 | `experiments/<name>/` | one experiment per folder (`run.py` and helpers); folder names match `results/` |
-| `results/<name>/` | the committed summaries (`summary*.json`) every number and figure of the paper is computed from |
+| `results/<name>/` | the committed summaries (`summary*.json`) the paper's results and figures are computed from |
 | `experiments/holm_v1/` | Holm-adjusted families over the committed summaries |
-| `experiments/claims_ledger_v1/` | re-derives every number written in the paper from `results/` (229 numbers) |
+| `experiments/claims_ledger_v1/` | re-derives 273 numbers written in the paper from `results/` |
 | `figures/make_figures.py` | builds the paper's figures and tables from `results/` |
 | `docs/preregistration.md` | analyses, hypotheses and reading rules fixed before the final runs |
 

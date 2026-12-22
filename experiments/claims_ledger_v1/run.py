@@ -19,6 +19,9 @@ HO = L('holm_v1/summary.json'); HCG = {r['name']: r for r in HO['gapfill camera 
 HA = HO['gapfill all four detectors (I1 - I0)']
 FA9 = L('deca_filled_amota_v1/summary.json')
 IB = L('deca_interp_fix_v1/summary_boot.json')
+E4 = L('deca_filled_amota_v2/summary_I1.json'); E4H = L('deca_filled_amota_v2/h4_holm.json')
+IBC = L('deca_interp_fix_cam_v1/summary_boot.json'); IBCS = {k: v for k, v in IBC.items() if isinstance(v, dict) and 'holds' in v}
+NZ = L('deca_loc_precision_v1/summary_noise.json'); NM = L('deca_loc_precision_v1/summary_measure.json')
 SA = L('deca_score_avg_v1/summary.json'); SAS = SA['sub']; assert SA['harness_ok']
 MG = L('deca_margin_change_v1/summary.json'); MGM, MGX = MG['family_M'], MG['family_X']
 def mgm(i, j, det='centerpoint'): return [r for r in MGM if r['det'] == det and {r['i'], r['j']} == {i, j}][0]
@@ -166,6 +169,35 @@ LEDGER = [  # (as written, value, source)
  ('+2.12', SAS['PUB_PCP']['gain_noavg'], 'E6 PUB_PCP'), ('+2.34', SAS['KF_PCP']['gain_noavg'], 'E6 KF_PCP'),
  ('6', int(SA['sign_check'].split()[0]), 'E6 sign check 6 of 6'),
  ('+3.98', min(v['both'] for v in SAS.values()), 'E6 both min'), ('+12.89', max(v['both'] for v in SAS.values()), 'E6 both max'),
+ ('7.9', 100*E4['Kalman / CenterPoint']['gt']['share_interpolated'], 'E4 GT interpolated share'),
+ ('40', 100*min(E4[k]['gt']['stats']['S_ff'] for k in E4 if k.endswith('CenterPoint') and not k.startswith(('SimpleTrack', '3DMOTFormer'))), 'E4 S_ff CP min'),
+ ('58', 100*max(E4[k]['gt']['stats']['S_ff'] for k in E4 if k.endswith('CenterPoint') and not k.startswith(('SimpleTrack', '3DMOTFormer'))), 'E4 S_ff CP max'),
+ ('46', 100*min(E4[k]['gt']['stats']['S_ff'] for k in E4 if k.endswith('PCP-MV')), 'E4 S_ff PCP min'), ('47', 100*max(E4[k]['gt']['stats']['S_ff'] for k in E4 if k.endswith('PCP-MV')), 'E4 PCP max'),
+ ('1.5', 100*min(E4[k]['gt']['stats']['S_of'] for k in E4), 'E4 S_of min'), ('3.9', 100*max(E4[k]['gt']['stats']['S_of'] for k in E4), 'E4 S_of max'),
+ ('20', E4H['n_holm'], 'E4 H4 Holm'), ('21', E4H['m'], 'E4 family'), ('593', E4['SimpleTrack / StreamPETR']['pooled']['n'], 'E4 ST SP filled'),
+ ('10', 100*min(E4[k]['gt']['stats']['S_ff'] for k in E4 if k.endswith(('MonoDIS', 'StreamPETR')) and not k.startswith('SimpleTrack')), 'E4 cam min'),
+ ('25', 100*max(E4[k]['gt']['stats']['S_ff'] for k in E4 if k.endswith(('MonoDIS', 'StreamPETR')) and not k.startswith('SimpleTrack')), 'E4 cam max'),
+ ('8', 100*min(E4[k]['pooled']['Q2'] for k in E4 if k.endswith(('MonoDIS', 'StreamPETR'))), 'E1 cam Q2 min'), ('54', 100*max(E4[k]['pooled']['Q2'] for k in E4 if k.endswith(('MonoDIS', 'StreamPETR'))), 'E1 cam Q2 max'),
+ ('10', sum(E4[k]['boot']['p_H1'] < 0.05 for k in E4 if k.endswith(('MonoDIS', 'StreamPETR'))), 'E1 cam H1 count'),
+ # E5 (localisation-noise control)
+ ('0.58', NM['MonoDIS']['pooled']['median_radial'], 'E5a MD radial'), ('0.42', NM['StreamPETR']['pooled']['median_radial'], 'E5a SP radial'),
+ ('0.11', NM['CenterPoint']['pooled']['median_radial'], 'E5a CP radial'),
+ ('0.85', [r for r in NZ['reading'] if r['camera'] == 'MonoDIS'][0]['sigma_add'], 'E5 sigma_add MD'),
+ ('0.60', [r for r in NZ['reading'] if r['camera'] == 'StreamPETR'][0]['sigma_add'], 'E5 sigma_add SP'),
+ ('+1.56', NZ['gain']['PUB 0.00']['delta'], 'E5 PUB 0'), ('+3.58', NZ['gain']['PUB 1.00']['delta'], 'E5 PUB 1'), ('+2.55', NZ['gain']['PUB 0.50']['delta'], 'E5 PUB 0.5'),
+ ('+0.87', NZ['gain']['KF 0.00']['delta'], 'E5 KF 0'), ('+1.21', NZ['gain']['KF 1.00']['delta'], 'E5 KF 1'), ('+1.33', NZ['gain']['KF 0.50']['delta'], 'E5 KF 0.5'),
+ ('-2.29', NZ['gain']['KF 2.00']['delta'], 'E5 KF 2'), ('-3.04', NZ['gain']['KF 2.00']['ci95'][0], ''), ('-1.38', NZ['gain']['KF 2.00']['ci95'][1], ''),
+ ('8', len(NZ['contrast']), 'E5 Holm family'),
+ ('2.02', [r for r in NZ['contrast'] if r['tracker'] == 'PUB' and r['sigma'] == 1.0][0]['delta'], 'E5 PUB s1 contrast'),
+ ('1.39', [r for r in NZ['contrast'] if r['tracker'] == 'PUB' and r['sigma'] == 1.0][0]['ci95'][0], ''),
+ ('2.79', [r for r in NZ['contrast'] if r['tracker'] == 'PUB' and r['sigma'] == 1.0][0]['ci95'][1], ''),
+ ('twelve', len(IBCS), 'E3 camera submissions'), ('eight', sum(v['official_excludes0'] for v in IBCS.values()), 'E3 camera excl 0'),
+ ('eight', sum(v['official_excludes0'] and v['holds'] for v in IBCS.values()), 'E3 camera holds'),
+ ('four', sum((not v['official_excludes0']) and v['gain_corrected']['ci95'][0] < 0 < v['gain_corrected']['ci95'][1] for v in IBCS.values()), 'E3 camera still include 0'),
+ ('-1.53', IBCS['MC_MD']['gain_corrected']['delta'], 'E3 MC MD cor'), ('-1.90', IBCS['MC_MD']['gain_official']['delta'], 'E3 MC MD off'),
+ ('-1.82', IBCS['KF_SP']['gain_corrected']['delta'], 'E3 KF SP cor'), ('-1.95', IBCS['KF_SP']['gain_official']['delta'], 'E3 KF SP off'),
+ ('-0.03', min(v['diff']['delta'] for v in IBCS.values()), 'E3 cam diff min'), ('+0.48', max(v['diff']['delta'] for v in IBCS.values()), 'E3 cam diff max'),
+ ('0', sum(v['diff']['ci95'][0] > 0 or v['diff']['ci95'][1] < 0 for v in IBCS.values()), 'E3 cam diff intervals excl 0'),
 ]
 EXTERNAL = {'66.7': 'SimpleTrack Table 10', '68.7': 'SimpleTrack Table 9 (2 Hz)', '71.2': '3DMOTFormer paper', '73.1': 'Poly-MOT README val',
             '74.0': 'MCTrack README val', '66.8': 'CenterPoint val detections (released file)', '0.637': 'Dimitrievski 2022',
@@ -174,7 +206,7 @@ flat = (TEX or '').replace('{,}', '').replace('$', '')
 flat = re.sub(r'(?<=\d),(?=\d{3})', '', flat)
 bad = 0
 for w, v, src in LEDGER:
-    WN = {'Nine': '9', 'seven': '7', 'all nine': '9', 'All six': '6', 'three that include': '3'}; wv = WN.get(w, w)
+    WN = {'Nine': '9', 'seven': '7', 'all nine': '9', 'All six': '6', 'three that include': '3', 'twelve': '12', 'eight': '8', 'four': '4'}; wv = WN.get(w, w)
     dec = len(wv.split('.')[1]) if '.' in wv else 0; ok_val = abs(round(v, dec) - float(wv)) < 1e-9 or abs(v - float(wv)) <= 0.5*10**-dec + 1e-9
     ok_txt = TEX is None or re.search(r'(?<![\d.])' + re.escape(w) + r'(?![\d])', flat) is not None
     if not (ok_val and ok_txt): bad += 1; print('FAIL %-7s derived %.4f  in_text=%s  (%s)' % (w, v, ok_txt, src))

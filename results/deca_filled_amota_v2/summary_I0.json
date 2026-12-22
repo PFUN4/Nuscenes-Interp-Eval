@@ -1,0 +1,4811 @@
+{
+ "Released greedy / MonoDIS": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.02021643848104425,
+    "tp_gt_interp": 421.3500000000002,
+    "tp_gt_orig": 20420.600000000002,
+    "tp_filled": 0,
+    "miss_gt_interp": 3690.949999999998,
+    "miss_gt_orig": 26310.07500000001
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.029499603827634537,
+     "tp_gt_interp": 12.1,
+     "tp_gt_orig": 398.0750000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 68.17500000000001,
+     "miss_gt_orig": 468.32500000000005
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.00022070183182520427,
+     "tp_gt_interp": 0.07500000000000001,
+     "tp_gt_orig": 339.7499999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 23.675000000000008,
+     "miss_gt_orig": 639.6999999999999
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.02289776776679894,
+     "tp_gt_interp": 325.29999999999995,
+     "tp_gt_orig": 13881.324999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 2707.2500000000014,
+     "miss_gt_orig": 16618.400000000005
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.01608342170378226,
+     "tp_gt_interp": 6.824999999999999,
+     "tp_gt_orig": 417.5249999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 51.125,
+     "miss_gt_orig": 463.5999999999998
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.017785353616569646,
+     "tp_gt_interp": 69.125,
+     "tp_gt_orig": 3817.4999999999995,
+     "tp_filled": 0,
+     "miss_gt_interp": 652.0,
+     "miss_gt_orig": 4995.000000000001
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.012658227848101264,
+     "tp_gt_interp": 1.55,
+     "tp_gt_orig": 120.90000000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 19.600000000000005,
+     "miss_gt_orig": 403.575
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.004390798264343275,
+     "tp_gt_interp": 6.375000000000002,
+     "tp_gt_orig": 1445.525,
+     "tp_filled": 0,
+     "miss_gt_interp": 169.12499999999997,
+     "miss_gt_orig": 2721.4750000000004
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     603,
+     248,
+     34
+    ],
+    "official": [
+     603.0,
+     248.0,
+     34.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     826,
+     271,
+     47
+    ],
+    "official": [
+     826.0,
+     271.0,
+     47.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     23280,
+     5104,
+     2192
+    ],
+    "official": [
+     23280.0,
+     5104.0,
+     2192.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     389,
+     231,
+     19
+    ],
+    "official": [
+     389.0,
+     231.0,
+     19.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     8066,
+     2737,
+     2365
+    ],
+    "official": [
+     8066.0,
+     2737.0,
+     2365.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     246,
+     212,
+     21
+    ],
+    "official": [
+     246.0,
+     212.0,
+     21.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     2393,
+     1281,
+     124
+    ],
+    "official": [
+     2393.0,
+     1281.0,
+     124.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Kalman / MonoDIS": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.020402199103615144,
+    "tp_gt_interp": 399.67499999999956,
+    "tp_gt_orig": 19190.12499999998,
+    "tp_filled": 0,
+    "miss_gt_interp": 3536.924999999996,
+    "miss_gt_orig": 25672.574999999975
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.028473998294970167,
+     "tp_gt_interp": 12.525000000000006,
+     "tp_gt_orig": 427.3500000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 71.975,
+     "miss_gt_orig": 484.65
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0002905498656206871,
+     "tp_gt_interp": 0.1,
+     "tp_gt_orig": 344.0750000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 23.650000000000002,
+     "miss_gt_orig": 635.3750000000001
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.023400341486882942,
+     "tp_gt_interp": 310.075,
+     "tp_gt_orig": 12940.8,
+     "tp_filled": 0,
+     "miss_gt_interp": 2590.624999999999,
+     "miss_gt_orig": 16232.849999999995
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.018873506093953385,
+     "tp_gt_interp": 7.975000000000001,
+     "tp_gt_orig": 414.57499999999993,
+     "tp_filled": 0,
+     "miss_gt_interp": 49.97500000000001,
+     "miss_gt_orig": 466.5500000000001
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.01713530350651451,
+     "tp_gt_interp": 60.925,
+     "tp_gt_orig": 3494.6,
+     "tp_filled": 0,
+     "miss_gt_interp": 612.125,
+     "miss_gt_orig": 4730.4
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.010534846029173421,
+     "tp_gt_interp": 1.3000000000000003,
+     "tp_gt_orig": 122.10000000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 19.849999999999998,
+     "miss_gt_orig": 402.375
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.004661483418191827,
+     "tp_gt_interp": 6.775,
+     "tp_gt_orig": 1446.6249999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 168.72499999999997,
+     "miss_gt_orig": 2720.374999999999
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     719,
+     322,
+     39
+    ],
+    "official": [
+     719.0,
+     322.0,
+     39.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     831,
+     346,
+     65
+    ],
+    "official": [
+     831.0,
+     346.0,
+     65.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     23504,
+     6529,
+     2389
+    ],
+    "official": [
+     23504.0,
+     6529.0,
+     2389.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     395,
+     260,
+     17
+    ],
+    "official": [
+     395.0,
+     260.0,
+     17.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     8111,
+     3108,
+     2600
+    ],
+    "official": [
+     8111.0,
+     3108.0,
+     2600.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     693,
+     3837,
+     128
+    ],
+    "official": [
+     693.0,
+     3837.0,
+     128.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     2616,
+     1508,
+     138
+    ],
+    "official": [
+     2616.0,
+     1508.0,
+     138.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Fast-Poly / MonoDIS": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.021251230435913405,
+    "tp_gt_interp": 426.92499999999967,
+    "tp_gt_orig": 19662.5,
+    "tp_filled": 0,
+    "miss_gt_interp": 3902.2749999999974,
+    "miss_gt_orig": 30045.62500000001
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.030393103960763914,
+     "tp_gt_interp": 10.225000000000001,
+     "tp_gt_orig": 326.20000000000005,
+     "tp_filled": 0,
+     "miss_gt_interp": 74.27500000000002,
+     "miss_gt_orig": 585.7999999999997
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.00018236527765113522,
+     "tp_gt_interp": 0.05,
+     "tp_gt_orig": 274.125,
+     "tp_filled": 0,
+     "miss_gt_interp": 19.95,
+     "miss_gt_orig": 550.675
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.02267983484449239,
+     "tp_gt_interp": 273.27500000000003,
+     "tp_gt_orig": 11775.975000000006,
+     "tp_filled": 0,
+     "miss_gt_interp": 2627.4249999999997,
+     "miss_gt_orig": 17397.675000000007
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.020966051124909277,
+     "tp_gt_interp": 6.500000000000001,
+     "tp_gt_orig": 303.5250000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 48.40000000000001,
+     "miss_gt_orig": 531.225
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.022766250955390272,
+     "tp_gt_interp": 122.125,
+     "tp_gt_orig": 5242.174999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 935.5249999999999,
+     "miss_gt_orig": 7682.825000000002
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.0051020408163265285,
+     "tp_gt_interp": 0.39999999999999997,
+     "tp_gt_orig": 78.00000000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 16.05,
+     "miss_gt_orig": 329.92499999999995
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.008557712377374248,
+     "tp_gt_interp": 14.350000000000003,
+     "tp_gt_orig": 1662.4999999999995,
+     "tp_filled": 0,
+     "miss_gt_interp": 180.64999999999998,
+     "miss_gt_orig": 2967.5000000000014
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     879,
+     273,
+     18
+    ],
+    "official": [
+     879.0,
+     273.0,
+     18.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     700,
+     276,
+     61
+    ],
+    "official": [
+     700.0,
+     276.0,
+     61.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     26717,
+     6947,
+     1697
+    ],
+    "official": [
+     26717.0,
+     6947.0,
+     1697.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     670,
+     255,
+     53
+    ],
+    "official": [
+     670.0,
+     255.0,
+     53.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     11973,
+     3445,
+     798
+    ],
+    "official": [
+     11973.0,
+     3445.0,
+     798.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     247,
+     118,
+     9
+    ],
+    "official": [
+     247.0,
+     118.0,
+     9.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     3303,
+     1909,
+     96
+    ],
+    "official": [
+     3303.0,
+     1909.0,
+     96.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Poly-MOT / MonoDIS": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.020497784023348786,
+    "tp_gt_interp": 455.0999999999997,
+    "tp_gt_orig": 21747.30000000003,
+    "tp_filled": 0,
+    "miss_gt_interp": 4209.549999999998,
+    "miss_gt_orig": 31800.325000000023
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.03717010713352498,
+     "tp_gt_interp": 14.225000000000003,
+     "tp_gt_orig": 368.47499999999985,
+     "tp_filled": 0,
+     "miss_gt_interp": 74.5,
+     "miss_gt_orig": 589.1250000000001
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.00028546959748786756,
+     "tp_gt_interp": 0.1,
+     "tp_gt_orig": 350.2,
+     "tp_filled": 0,
+     "miss_gt_interp": 24.900000000000002,
+     "miss_gt_orig": 680.8000000000001
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.020193852015089823,
+     "tp_gt_interp": 270.325,
+     "tp_gt_orig": 13116.175000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 2894.075000000001,
+     "miss_gt_orig": 18709.624999999993
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.020287338174928966,
+     "tp_gt_interp": 6.4250000000000025,
+     "tp_gt_orig": 310.2749999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 48.475,
+     "miss_gt_orig": 524.475
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.025421680104163583,
+     "tp_gt_interp": 149.85000000000002,
+     "tp_gt_orig": 5744.7249999999985,
+     "tp_filled": 0,
+     "miss_gt_interp": 955.8750000000001,
+     "miss_gt_orig": 7767.774999999997
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.0066166740185266875,
+     "tp_gt_interp": 0.75,
+     "tp_gt_orig": 112.6,
+     "tp_filled": 0,
+     "miss_gt_interp": 20.400000000000006,
+     "miss_gt_orig": 411.87500000000006
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.0076353243946481655,
+     "tp_gt_interp": 13.425000000000002,
+     "tp_gt_orig": 1744.85,
+     "tp_filled": 0,
+     "miss_gt_interp": 191.325,
+     "miss_gt_orig": 3116.6500000000024
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     769,
+     229,
+     22
+    ],
+    "official": [
+     769.0,
+     229.0,
+     22.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1054,
+     517,
+     20
+    ],
+    "official": [
+     1054.0,
+     517.0,
+     20.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     31940,
+     10959,
+     1368
+    ],
+    "official": [
+     31940.0,
+     10959.0,
+     1368.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     677,
+     254,
+     58
+    ],
+    "official": [
+     677.0,
+     254.0,
+     58.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     12158,
+     4150,
+     860
+    ],
+    "official": [
+     12158.0,
+     4150.0,
+     860.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     255,
+     138,
+     6
+    ],
+    "official": [
+     255.0,
+     138.0,
+     6.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     3273,
+     2023,
+     49
+    ],
+    "official": [
+     3273.0,
+     2023.0,
+     49.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "MCTrack / MonoDIS": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.015965325878327608,
+    "tp_gt_interp": 306.0999999999998,
+    "tp_gt_orig": 18866.700000000015,
+    "tp_filled": 0,
+    "miss_gt_interp": 3629.175,
+    "miss_gt_orig": 27056.72500000001
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.032617406635678775,
+     "tp_gt_interp": 10.175,
+     "tp_gt_orig": 301.7750000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 70.10000000000001,
+     "miss_gt_orig": 564.6249999999998
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0014194026166378677,
+     "tp_gt_interp": 0.5750000000000003,
+     "tp_gt_orig": 404.5250000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 26.925000000000004,
+     "miss_gt_orig": 729.575
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.012937544086867023,
+     "tp_gt_interp": 139.85,
+     "tp_gt_orig": 10669.775000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 2365.3000000000006,
+     "miss_gt_orig": 14525.65
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.019787826348656987,
+     "tp_gt_interp": 6.575000000000001,
+     "tp_gt_orig": 325.70000000000005,
+     "tp_filled": 0,
+     "miss_gt_interp": 51.375000000000014,
+     "miss_gt_orig": 555.425
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.02409472055919366,
+     "tp_gt_interp": 135.12500000000003,
+     "tp_gt_orig": 5472.950000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 922.5250000000002,
+     "miss_gt_orig": 7452.049999999998
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.0158144438587243,
+     "tp_gt_interp": 0.7500000000000001,
+     "tp_gt_orig": 46.675000000000004,
+     "tp_filled": 0,
+     "miss_gt_interp": 11.0,
+     "miss_gt_orig": 244.70000000000005
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.007869267645551303,
+     "tp_gt_interp": 13.049999999999997,
+     "tp_gt_orig": 1645.2999999999993,
+     "tp_filled": 0,
+     "miss_gt_interp": 181.94999999999996,
+     "miss_gt_orig": 2984.6999999999994
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     791,
+     224,
+     20
+    ],
+    "official": [
+     791.0,
+     224.0,
+     20.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1042,
+     301,
+     4
+    ],
+    "official": [
+     1042.0,
+     301.0,
+     4.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     25494,
+     5215,
+     5453
+    ],
+    "official": [
+     25494.0,
+     5215.0,
+     5453.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     801,
+     376,
+     58
+    ],
+    "official": [
+     801.0,
+     376.0,
+     58.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     11152,
+     3212,
+     857
+    ],
+    "official": [
+     11152.0,
+     3212.0,
+     857.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     244,
+     132,
+     2
+    ],
+    "official": [
+     244.0,
+     132.0,
+     2.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     3071,
+     1756,
+     76
+    ],
+    "official": [
+     3071.0,
+     1756.0,
+     76.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "SimpleTrack / MonoDIS": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.025339836309965665,
+    "tp_gt_interp": 704.1250000000005,
+    "tp_gt_orig": 27083.149999999972,
+    "tp_filled": 0,
+    "miss_gt_interp": 4381.849999999999,
+    "miss_gt_orig": 31027.425000000025
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.04132931651289776,
+     "tp_gt_interp": 21.95,
+     "tp_gt_orig": 509.15000000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 75.22500000000002,
+     "miss_gt_orig": 539.65
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.00024324981756263685,
+     "tp_gt_interp": 0.1,
+     "tp_gt_orig": 410.99999999999994,
+     "tp_filled": 0,
+     "miss_gt_interp": 27.40000000000001,
+     "miss_gt_orig": 723.1
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.021575400464612447,
+     "tp_gt_interp": 337.6000000000001,
+     "tp_gt_orig": 15309.850000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 3090.499999999999,
+     "miss_gt_orig": 19168.10000000001
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.026412184306921143,
+     "tp_gt_interp": 13.699999999999996,
+     "tp_gt_orig": 504.99999999999994,
+     "tp_filled": 0,
+     "miss_gt_interp": 53.4,
+     "miss_gt_orig": 515.25
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.03597049977799434,
+     "tp_gt_interp": 322.0249999999999,
+     "tp_gt_orig": 8630.450000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 927.9250000000001,
+     "miss_gt_orig": 6644.5499999999965
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.008938071930197916,
+     "tp_gt_interp": 1.05,
+     "tp_gt_orig": 116.425,
+     "tp_filled": 0,
+     "miss_gt_interp": 20.099999999999998,
+     "miss_gt_orig": 408.05
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.0047856554638822865,
+     "tp_gt_interp": 7.700000000000002,
+     "tp_gt_orig": 1601.2749999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 187.29999999999995,
+     "miss_gt_orig": 3028.7250000000004
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     796,
+     231,
+     30
+    ],
+    "official": [
+     796.0,
+     231.0,
+     30.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1011,
+     302,
+     5
+    ],
+    "official": [
+     1011.0,
+     302.0,
+     5.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     29746,
+     7842,
+     581
+    ],
+    "official": [
+     29746.0,
+     7842.0,
+     581.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     700,
+     356,
+     77
+    ],
+    "official": [
+     700.0,
+     356.0,
+     77.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     10769,
+     3901,
+     902
+    ],
+    "official": [
+     10769.0,
+     3901.0,
+     902.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     253,
+     242,
+     8
+    ],
+    "official": [
+     253.0,
+     242.0,
+     8.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     3041,
+     1655,
+     14
+    ],
+    "official": [
+     3041.0,
+     1655.0,
+     14.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Released greedy / StreamPETR": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.03748484519126438,
+    "tp_gt_interp": 1560.6,
+    "tp_gt_orig": 40072.224999999955,
+    "tp_filled": 0,
+    "miss_gt_interp": 4775.474999999999,
+    "miss_gt_orig": 33208.175
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.05415522081685634,
+     "tp_gt_interp": 44.849999999999994,
+     "tp_gt_orig": 783.3249999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 73.45,
+     "miss_gt_orig": 493.4750000000001
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0025641025641025654,
+     "tp_gt_interp": 1.8500000000000005,
+     "tp_gt_orig": 719.6499999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 34.400000000000006,
+     "miss_gt_orig": 775.3000000000002
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.04105071290738096,
+     "tp_gt_interp": 1036.55,
+     "tp_gt_orig": 24213.924999999996,
+     "tp_filled": 0,
+     "miss_gt_interp": 3314.500000000001,
+     "miss_gt_orig": 19546.549999999996
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.04204811923805855,
+     "tp_gt_interp": 32.725,
+     "tp_gt_orig": 745.5499999999996,
+     "tp_filled": 0,
+     "miss_gt_interp": 49.62499999999999,
+     "miss_gt_orig": 506.57499999999976
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.03824106872289545,
+     "tp_gt_interp": 375.42499999999995,
+     "tp_gt_orig": 9441.90000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 1018.7500000000002,
+     "miss_gt_orig": 7595.599999999999
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.02121034342704996,
+     "tp_gt_interp": 11.750000000000002,
+     "tp_gt_orig": 542.225,
+     "tp_filled": 0,
+     "miss_gt_interp": 39.95,
+     "miss_gt_orig": 739.8249999999999
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.015598273193776994,
+     "tp_gt_interp": 57.45000000000001,
+     "tp_gt_orig": 3625.649999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 244.79999999999998,
+     "miss_gt_orig": 3550.8500000000013
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     987,
+     298,
+     33
+    ],
+    "official": [
+     987.0,
+     298.0,
+     33.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1166,
+     147,
+     17
+    ],
+    "official": [
+     1166.0,
+     147.0,
+     17.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     38262,
+     8740,
+     561
+    ],
+    "official": [
+     38262.0,
+     8740.0,
+     561.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     991,
+     384,
+     34
+    ],
+    "official": [
+     991.0,
+     384.0,
+     34.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     15757,
+     4829,
+     792
+    ],
+    "official": [
+     15757.0,
+     4829.0,
+     792.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     805,
+     355,
+     7
+    ],
+    "official": [
+     805.0,
+     355.0,
+     7.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     5711,
+     1834,
+     57
+    ],
+    "official": [
+     5711.0,
+     1834.0,
+     57.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Kalman / StreamPETR": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.038750123466780605,
+    "tp_gt_interp": 1628.1000000000006,
+    "tp_gt_orig": 40387.25000000001,
+    "tp_filled": 0,
+    "miss_gt_interp": 4706.599999999995,
+    "miss_gt_orig": 32760.34999999999
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.054954441913439636,
+     "tp_gt_interp": 48.25000000000001,
+     "tp_gt_orig": 829.7500000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 74.275,
+     "miss_gt_orig": 492.64999999999986
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0024213075060532693,
+     "tp_gt_interp": 1.6750000000000005,
+     "tp_gt_orig": 690.1000000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 33.32500000000001,
+     "miss_gt_orig": 753.3000000000003
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.042870961652632926,
+     "tp_gt_interp": 1095.8,
+     "tp_gt_orig": 24464.625,
+     "tp_filled": 0,
+     "miss_gt_interp": 3255.250000000001,
+     "miss_gt_orig": 19295.85
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.040805476174652765,
+     "tp_gt_interp": 30.700000000000006,
+     "tp_gt_orig": 721.6499999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 54.70000000000002,
+     "miss_gt_orig": 576.85
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.038515821758970635,
+     "tp_gt_interp": 386.14999999999986,
+     "tp_gt_orig": 9639.6,
+     "tp_filled": 0,
+     "miss_gt_interp": 1008.0250000000001,
+     "miss_gt_orig": 7397.900000000003
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.02253544210440057,
+     "tp_gt_interp": 13.750000000000002,
+     "tp_gt_orig": 596.3999999999997,
+     "tp_filled": 0,
+     "miss_gt_interp": 40.300000000000004,
+     "miss_gt_orig": 743.925
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.014805971002888276,
+     "tp_gt_interp": 51.775,
+     "tp_gt_orig": 3445.124999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 240.72499999999994,
+     "miss_gt_orig": 3499.875000000001
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     910,
+     260,
+     15
+    ],
+    "official": [
+     910.0,
+     260.0,
+     15.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1129,
+     150,
+     26
+    ],
+    "official": [
+     1129.0,
+     150.0,
+     26.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     36677,
+     8961,
+     788
+    ],
+    "official": [
+     36677.0,
+     8961.0,
+     788.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     936,
+     222,
+     9
+    ],
+    "official": [
+     936.0,
+     222.0,
+     9.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     14353,
+     4133,
+     808
+    ],
+    "official": [
+     14353.0,
+     4133.0,
+     808.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     806,
+     344,
+     4
+    ],
+    "official": [
+     806.0,
+     344.0,
+     4.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     5715,
+     1901,
+     74
+    ],
+    "official": [
+     5715.0,
+     1901.0,
+     74.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Fast-Poly / StreamPETR": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.027843191776325694,
+    "tp_gt_interp": 971.3000000000002,
+    "tp_gt_orig": 33913.35,
+    "tp_filled": 0,
+    "miss_gt_interp": 5149.199999999997,
+    "miss_gt_orig": 36825.09999999998
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.0344546048334422,
+     "tp_gt_interp": 15.825,
+     "tp_gt_orig": 443.47499999999997,
+     "tp_filled": 0,
+     "miss_gt_interp": 85.57499999999996,
+     "miss_gt_orig": 650.9250000000001
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0018188432157148066,
+     "tp_gt_interp": 1.1250000000000004,
+     "tp_gt_orig": 617.3999999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 33.87500000000001,
+     "miss_gt_orig": 825.9999999999998
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.027559997087267536,
+     "tp_gt_interp": 596.1,
+     "tp_gt_orig": 21033.075000000008,
+     "tp_filled": 0,
+     "miss_gt_interp": 3623.0999999999985,
+     "miss_gt_orig": 21401.324999999997
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.036551789613595384,
+     "tp_gt_interp": 19.250000000000007,
+     "tp_gt_orig": 507.3999999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 60.05,
+     "miss_gt_orig": 698.3499999999999
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.037017263962951685,
+     "tp_gt_interp": 298.15,
+     "tp_gt_orig": 7756.200000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 1047.95,
+     "miss_gt_orig": 8693.800000000003
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.014650164182874464,
+     "tp_gt_interp": 5.800000000000001,
+     "tp_gt_orig": 390.1,
+     "tp_filled": 0,
+     "miss_gt_interp": 41.2,
+     "miss_gt_orig": 775.3999999999999
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.010950558462860263,
+     "tp_gt_interp": 35.04999999999999,
+     "tp_gt_orig": 3165.7000000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 257.44999999999993,
+     "miss_gt_orig": 3779.2999999999993
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1117,
+     341,
+     10
+    ],
+    "official": [
+     1117.0,
+     341.0,
+     10.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1290,
+     163,
+     1
+    ],
+    "official": [
+     1290.0,
+     163.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     44178,
+     9743,
+     164
+    ],
+    "official": [
+     44178.0,
+     9743.0,
+     164.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1259,
+     280,
+     16
+    ],
+    "official": [
+     1259.0,
+     280.0,
+     16.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     15048,
+     3826,
+     300
+    ],
+    "official": [
+     15048.0,
+     3826.0,
+     300.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     877,
+     318,
+     0
+    ],
+    "official": [
+     877.0,
+     318.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     6431,
+     2436,
+     16
+    ],
+    "official": [
+     6431.0,
+     2436.0,
+     16.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Poly-MOT / StreamPETR": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.028041870136240946,
+    "tp_gt_interp": 1006.0749999999991,
+    "tp_gt_orig": 34871.52500000004,
+    "tp_filled": 0,
+    "miss_gt_interp": 5177.724999999997,
+    "miss_gt_orig": 36783.07500000002
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.036917667740990326,
+     "tp_gt_interp": 18.900000000000002,
+     "tp_gt_orig": 493.0500000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 86.72500000000001,
+     "miss_gt_orig": 646.95
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0022336639660785963,
+     "tp_gt_interp": 1.4750000000000005,
+     "tp_gt_orig": 658.8749999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 34.775000000000006,
+     "miss_gt_orig": 836.075
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.026799333346459456,
+     "tp_gt_interp": 578.4749999999998,
+     "tp_gt_orig": 21006.950000000008,
+     "tp_filled": 0,
+     "miss_gt_interp": 3640.725000000001,
+     "miss_gt_orig": 21427.45000000001
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.03505535055350554,
+     "tp_gt_interp": 18.525,
+     "tp_gt_orig": 509.92499999999995,
+     "tp_filled": 0,
+     "miss_gt_interp": 60.775000000000006,
+     "miss_gt_orig": 695.8249999999999
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.038885096700796366,
+     "tp_gt_interp": 341.8000000000001,
+     "tp_gt_orig": 8448.200000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 1052.3750000000002,
+     "miss_gt_orig": 8589.300000000003
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.01607289755109789,
+     "tp_gt_interp": 6.35,
+     "tp_gt_orig": 388.725,
+     "tp_filled": 0,
+     "miss_gt_interp": 40.650000000000006,
+     "miss_gt_orig": 776.7749999999999
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.01190423767375636,
+     "tp_gt_interp": 40.54999999999999,
+     "tp_gt_orig": 3365.800000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 261.7,
+     "miss_gt_orig": 3810.7000000000007
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1154,
+     349,
+     16
+    ],
+    "official": [
+     1154.0,
+     349.0,
+     16.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1305,
+     201,
+     3
+    ],
+    "official": [
+     1305.0,
+     201.0,
+     3.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     42698,
+     8326,
+     99
+    ],
+    "official": [
+     42698.0,
+     8326.0,
+     99.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1254,
+     229,
+     13
+    ],
+    "official": [
+     1254.0,
+     229.0,
+     13.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     14881,
+     3910,
+     295
+    ],
+    "official": [
+     14881.0,
+     3910.0,
+     295.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     867,
+     340,
+     0
+    ],
+    "official": [
+     867.0,
+     340.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     6229,
+     2346,
+     9
+    ],
+    "official": [
+     6229.0,
+     2346.0,
+     9.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "MCTrack / StreamPETR": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.02591497230027986,
+    "tp_gt_interp": 896.6249999999999,
+    "tp_gt_orig": 33702.099999999984,
+    "tp_filled": 0,
+    "miss_gt_interp": 5152.899999999998,
+    "miss_gt_orig": 36575.65000000001
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.032584207923512284,
+     "tp_gt_interp": 14.825000000000001,
+     "tp_gt_orig": 440.15000000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 86.57499999999997,
+     "miss_gt_orig": 654.25
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0019865401767615353,
+     "tp_gt_interp": 1.2250000000000005,
+     "tp_gt_orig": 615.4249999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 33.775000000000006,
+     "miss_gt_orig": 827.9750000000001
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.02312733967474685,
+     "tp_gt_interp": 471.07499999999993,
+     "tp_gt_orig": 19897.675000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 3616.275000000002,
+     "miss_gt_orig": 21210.649999999998
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.03459147424511544,
+     "tp_gt_interp": 19.475,
+     "tp_gt_orig": 543.5250000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 62.87499999999999,
+     "miss_gt_orig": 708.6000000000003
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.038951000062521654,
+     "tp_gt_interp": 342.65,
+     "tp_gt_orig": 8454.300000000003,
+     "tp_filled": 0,
+     "miss_gt_interp": 1051.525,
+     "miss_gt_orig": 8583.2
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.015096733269901682,
+     "tp_gt_interp": 5.950000000000001,
+     "tp_gt_orig": 388.17500000000007,
+     "tp_filled": 0,
+     "miss_gt_interp": 41.05,
+     "miss_gt_orig": 777.3249999999998
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.012168523400724086,
+     "tp_gt_interp": 41.42499999999999,
+     "tp_gt_orig": 3362.85,
+     "tp_filled": 0,
+     "miss_gt_interp": 260.82499999999993,
+     "miss_gt_orig": 3813.650000000002
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1155,
+     299,
+     9
+    ],
+    "official": [
+     1155.0,
+     299.0,
+     9.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1291,
+     184,
+     1
+    ],
+    "official": [
+     1291.0,
+     184.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     42563,
+     7598,
+     186
+    ],
+    "official": [
+     42563.0,
+     7598.0,
+     186.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1221,
+     230,
+     10
+    ],
+    "official": [
+     1221.0,
+     230.0,
+     10.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     14228,
+     3118,
+     241
+    ],
+    "official": [
+     14228.0,
+     3118.0,
+     241.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     923,
+     340,
+     0
+    ],
+    "official": [
+     923.0,
+     340.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     6458,
+     2432,
+     6
+    ],
+    "official": [
+     6458.0,
+     2432.0,
+     6.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "SimpleTrack / StreamPETR": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.03673181354979051,
+    "tp_gt_interp": 1512.0999999999997,
+    "tp_gt_orig": 39653.850000000035,
+    "tp_filled": 0,
+    "miss_gt_interp": 4965.725,
+    "miss_gt_orig": 35249.524999999965
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.053279098456306434,
+     "tp_gt_interp": 39.94999999999998,
+     "tp_gt_orig": 709.8750000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 82.57499999999996,
+     "miss_gt_orig": 612.5250000000001
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0023739543296405156,
+     "tp_gt_interp": 1.5750000000000006,
+     "tp_gt_orig": 661.8750000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 34.675000000000004,
+     "miss_gt_orig": 833.0750000000002
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.03562576722357082,
+     "tp_gt_interp": 837.2750000000004,
+     "tp_gt_orig": 22664.675000000007,
+     "tp_filled": 0,
+     "miss_gt_interp": 3513.7749999999987,
+     "miss_gt_orig": 21095.8
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.04127129704751493,
+     "tp_gt_interp": 29.250000000000007,
+     "tp_gt_orig": 679.4749999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 56.150000000000006,
+     "miss_gt_orig": 619.025
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.047386777247080056,
+     "tp_gt_interp": 560.8000000000001,
+     "tp_gt_orig": 11273.725,
+     "tp_filled": 0,
+     "miss_gt_interp": 977.6,
+     "miss_gt_orig": 7526.275000000001
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.017631174882194102,
+     "tp_gt_interp": 8.325000000000001,
+     "tp_gt_orig": 463.85,
+     "tp_filled": 0,
+     "miss_gt_interp": 43.375,
+     "miss_gt_orig": 818.1999999999999
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.010794980372762948,
+     "tp_gt_interp": 34.92499999999999,
+     "tp_gt_orig": 3200.375000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 257.575,
+     "miss_gt_orig": 3744.624999999999
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1095,
+     368,
+     9
+    ],
+    "official": [
+     1095.0,
+     368.0,
+     9.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1255,
+     164,
+     1
+    ],
+    "official": [
+     1255.0,
+     164.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     41041,
+     10174,
+     258
+    ],
+    "official": [
+     41041.0,
+     10174.0,
+     258.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1204,
+     342,
+     29
+    ],
+    "official": [
+     1204.0,
+     342.0,
+     29.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     14304,
+     4021,
+     352
+    ],
+    "official": [
+     14304.0,
+     4021.0,
+     352.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     943,
+     429,
+     0
+    ],
+    "official": [
+     943.0,
+     429.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     5814,
+     1912,
+     5
+    ],
+    "official": [
+     5814.0,
+     1912.0,
+     5.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Poly-MOT / CenterPoint": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.02503067995775237,
+    "tp_gt_interp": 1141.7000000000003,
+    "tp_gt_orig": 44470.32500000001,
+    "tp_filled": 0,
+    "miss_gt_interp": 6013.2000000000035,
+    "miss_gt_orig": 38702.99999999999
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.031907739896442744,
+     "tp_gt_interp": 23.724999999999998,
+     "tp_gt_orig": 719.8249999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 111.47499999999997,
+     "miss_gt_orig": 739.375
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.00056959965281545,
+     "tp_gt_interp": 0.5250000000000001,
+     "tp_gt_orig": 921.1749999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 43.225000000000016,
+     "miss_gt_orig": 883.075
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.025320854507031112,
+     "tp_gt_interp": 672.1750000000001,
+     "tp_gt_orig": 25874.125000000004,
+     "tp_filled": 0,
+     "miss_gt_interp": 4074.425000000001,
+     "miss_gt_orig": 21864.575
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.022804434696391557,
+     "tp_gt_interp": 18.975000000000005,
+     "tp_gt_orig": 813.1,
+     "tp_filled": 0,
+     "miss_gt_interp": 84.72499999999998,
+     "miss_gt_orig": 763.65
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.03263819289990105,
+     "tp_gt_interp": 389.9750000000001,
+     "tp_gt_orig": 11558.449999999995,
+     "tp_filled": 0,
+     "miss_gt_interp": 1340.725,
+     "miss_gt_orig": 9591.549999999996
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.007626382753803755,
+     "tp_gt_interp": 5.050000000000001,
+     "tp_gt_orig": 657.125,
+     "tp_filled": 0,
+     "miss_gt_interp": 58.4,
+     "miss_gt_orig": 916.3
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.007902117337915007,
+     "tp_gt_interp": 31.27500000000001,
+     "tp_gt_orig": 3926.5249999999996,
+     "tp_filled": 0,
+     "miss_gt_interp": 300.2250000000001,
+     "miss_gt_orig": 3944.4749999999985
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1237,
+     235,
+     0
+    ],
+    "official": [
+     1237.0,
+     235.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1772,
+     144,
+     0
+    ],
+    "official": [
+     1772.0,
+     144.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     49034,
+     6583,
+     114
+    ],
+    "official": [
+     49034.0,
+     6583.0,
+     114.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1427,
+     108,
+     0
+    ],
+    "official": [
+     1427.0,
+     108.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     21334,
+     3976,
+     239
+    ],
+    "official": [
+     21334.0,
+     3976.0,
+     239.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1421,
+     398,
+     2
+    ],
+    "official": [
+     1421.0,
+     398.0,
+     2.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     6999,
+     1534,
+     6
+    ],
+    "official": [
+     6999.0,
+     1534.0,
+     6.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "MCTrack / CenterPoint": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.02090885929790362,
+    "tp_gt_interp": 894.55,
+    "tp_gt_orig": 41888.75,
+    "tp_filled": 0,
+    "miss_gt_interp": 5982.725000000002,
+    "miss_gt_orig": 38444.07499999999
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.03011853882751392,
+     "tp_gt_interp": 18.675000000000004,
+     "tp_gt_orig": 601.375,
+     "tp_filled": 0,
+     "miss_gt_interp": 103.85000000000002,
+     "miss_gt_orig": 721.0250000000002
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.00048520135856380413,
+     "tp_gt_interp": 0.42500000000000004,
+     "tp_gt_orig": 875.4999999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 42.07500000000002,
+     "miss_gt_orig": 877.2
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.01799954026831612,
+     "tp_gt_interp": 430.6749999999998,
+     "tp_gt_orig": 23496.324999999997,
+     "tp_filled": 0,
+     "miss_gt_interp": 4052.2249999999995,
+     "miss_gt_orig": 21590.22499999999
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.023193870832585152,
+     "tp_gt_interp": 19.37500000000001,
+     "tp_gt_orig": 815.9750000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 84.32499999999999,
+     "miss_gt_orig": 760.775
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.03271302973758972,
+     "tp_gt_interp": 389.19999999999993,
+     "tp_gt_orig": 11508.199999999997,
+     "tp_filled": 0,
+     "miss_gt_interp": 1341.5000000000005,
+     "miss_gt_orig": 9641.800000000001
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.007584860318413938,
+     "tp_gt_interp": 5.05,
+     "tp_gt_orig": 660.75,
+     "tp_filled": 0,
+     "miss_gt_interp": 58.39999999999999,
+     "miss_gt_orig": 912.6750000000001
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.007862637327965378,
+     "tp_gt_interp": 31.15000000000001,
+     "tp_gt_orig": 3930.624999999997,
+     "tp_filled": 0,
+     "miss_gt_interp": 300.3499999999999,
+     "miss_gt_orig": 3940.375
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1185,
+     236,
+     1
+    ],
+    "official": [
+     1185.0,
+     236.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1728,
+     120,
+     0
+    ],
+    "official": [
+     1728.0,
+     120.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     47709,
+     4686,
+     144
+    ],
+    "official": [
+     47709.0,
+     4686.0,
+     144.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1419,
+     122,
+     2
+    ],
+    "official": [
+     1419.0,
+     122.0,
+     2.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     21329,
+     3653,
+     182
+    ],
+    "official": [
+     21329.0,
+     3653.0,
+     182.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1441,
+     388,
+     1
+    ],
+    "official": [
+     1441.0,
+     388.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     7451,
+     1895,
+     3
+    ],
+    "official": [
+     7451.0,
+     1895.0,
+     3.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Fast-Poly / CenterPoint": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.023833348807300963,
+    "tp_gt_interp": 1039.6500000000003,
+    "tp_gt_orig": 42582.00000000001,
+    "tp_filled": 0,
+    "miss_gt_interp": 5925.624999999992,
+    "miss_gt_orig": 38534.99999999998
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.03084901018206595,
+     "tp_gt_interp": 20.375000000000004,
+     "tp_gt_orig": 640.0999999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 106.37499999999994,
+     "miss_gt_orig": 727.9000000000002
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0005115961800818554,
+     "tp_gt_interp": 0.45000000000000007,
+     "tp_gt_orig": 879.1500000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 42.05000000000002,
+     "miss_gt_orig": 873.5500000000001
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.023947827735174017,
+     "tp_gt_interp": 606.4499999999998,
+     "tp_gt_orig": 24717.350000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 4008.3000000000015,
+     "miss_gt_orig": 21695.274999999998
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.02298332582244255,
+     "tp_gt_interp": 19.125000000000004,
+     "tp_gt_orig": 812.9999999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 84.57500000000002,
+     "miss_gt_orig": 763.75
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.03165114662344965,
+     "tp_gt_interp": 357.40000000000015,
+     "tp_gt_orig": 10934.450000000006,
+     "tp_filled": 0,
+     "miss_gt_interp": 1325.2250000000008,
+     "miss_gt_orig": 9628.049999999996
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.007936806469813807,
+     "tp_gt_interp": 5.2749999999999995,
+     "tp_gt_orig": 659.3499999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 58.17500000000001,
+     "miss_gt_orig": 914.0749999999998
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.007703112107679807,
+     "tp_gt_interp": 30.574999999999996,
+     "tp_gt_orig": 3938.6,
+     "tp_filled": 0,
+     "miss_gt_interp": 300.925,
+     "miss_gt_orig": 3932.3999999999983
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1232,
+     205,
+     0
+    ],
+    "official": [
+     1232.0,
+     205.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1751,
+     140,
+     9
+    ],
+    "official": [
+     1751.0,
+     140.0,
+     9.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     47831,
+     5736,
+     195
+    ],
+    "official": [
+     47831.0,
+     5736.0,
+     195.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1544,
+     234,
+     10
+    ],
+    "official": [
+     1544.0,
+     234.0,
+     10.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     21282,
+     3823,
+     246
+    ],
+    "official": [
+     21282.0,
+     3823.0,
+     246.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1371,
+     303,
+     1
+    ],
+    "official": [
+     1371.0,
+     303.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     6796,
+     1304,
+     11
+    ],
+    "official": [
+     6796.0,
+     1304.0,
+     11.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Released greedy / CenterPoint": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.02013047139028765,
+    "tp_gt_interp": 863.0999999999999,
+    "tp_gt_orig": 42012.19999999999,
+    "tp_filled": 0,
+    "miss_gt_interp": 6021.849999999997,
+    "miss_gt_orig": 37805.34999999997
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.027673138220805565,
+     "tp_gt_interp": 19.099999999999998,
+     "tp_gt_orig": 671.0999999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 107.65,
+     "miss_gt_orig": 696.9000000000002
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0006320161314593554,
+     "tp_gt_interp": 0.5249999999999999,
+     "tp_gt_orig": 830.1499999999997,
+     "tp_filled": 0,
+     "miss_gt_interp": 40.72500000000002,
+     "miss_gt_orig": 871.0
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.021404554357651418,
+     "tp_gt_interp": 542.8499999999999,
+     "tp_gt_orig": 24818.575000000015,
+     "tp_filled": 0,
+     "miss_gt_interp": 4071.899999999998,
+     "miss_gt_orig": 21594.04999999999
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.015879506576705518,
+     "tp_gt_interp": 11.650000000000002,
+     "tp_gt_orig": 722.0,
+     "tp_filled": 0,
+     "miss_gt_interp": 82.9,
+     "miss_gt_orig": 715.6250000000001
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.024446262981566956,
+     "tp_gt_interp": 270.3499999999999,
+     "tp_gt_orig": 10788.6,
+     "tp_filled": 0,
+     "miss_gt_interp": 1364.2000000000003,
+     "miss_gt_orig": 9186.399999999998
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.005555117800015759,
+     "tp_gt_interp": 3.5249999999999995,
+     "tp_gt_orig": 631.0249999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 57.574999999999996,
+     "miss_gt_orig": 884.1250000000001
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.004234614467798701,
+     "tp_gt_interp": 15.100000000000001,
+     "tp_gt_orig": 3550.750000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 296.89999999999986,
+     "miss_gt_orig": 3857.249999999999
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     996,
+     229,
+     0
+    ],
+    "official": [
+     996.0,
+     229.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1690,
+     94,
+     2
+    ],
+    "official": [
+     1690.0,
+     94.0,
+     2.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     47944,
+     6289,
+     278
+    ],
+    "official": [
+     47944.0,
+     6289.0,
+     278.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1309,
+     193,
+     12
+    ],
+    "official": [
+     1309.0,
+     193.0,
+     12.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     19423,
+     3182,
+     521
+    ],
+    "official": [
+     19423.0,
+     3182.0,
+     521.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1286,
+     325,
+     15
+    ],
+    "official": [
+     1286.0,
+     325.0,
+     15.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     6551,
+     1332,
+     33
+    ],
+    "official": [
+     6551.0,
+     1332.0,
+     33.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "SimpleTrack / CenterPoint": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.02554623959462375,
+    "tp_gt_interp": 1169.6250000000002,
+    "tp_gt_orig": 44614.99999999999,
+    "tp_filled": 0,
+    "miss_gt_interp": 5972.400000000002,
+    "miss_gt_orig": 38228.124999999985
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.03572988828558945,
+     "tp_gt_interp": 28.624999999999996,
+     "tp_gt_orig": 772.5250000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 110.8,
+     "miss_gt_orig": 732.2750000000003
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0008283347614967159,
+     "tp_gt_interp": 0.7250000000000003,
+     "tp_gt_orig": 874.5249999999996,
+     "tp_filled": 0,
+     "miss_gt_interp": 41.77500000000002,
+     "miss_gt_orig": 878.1750000000001
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.025848196671224614,
+     "tp_gt_interp": 689.4999999999999,
+     "tp_gt_orig": 25985.475000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 4057.099999999999,
+     "miss_gt_orig": 21753.224999999988
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.0253213742188259,
+     "tp_gt_interp": 19.550000000000008,
+     "tp_gt_orig": 752.5250000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 78.05000000000001,
+     "miss_gt_orig": 731.4749999999998
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.03294849458935536,
+     "tp_gt_interp": 402.8249999999999,
+     "tp_gt_orig": 11823.075000000004,
+     "tp_filled": 0,
+     "miss_gt_interp": 1327.875,
+     "miss_gt_orig": 9326.925000000003
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.0072060635477728405,
+     "tp_gt_interp": 4.825,
+     "tp_gt_orig": 664.75,
+     "tp_filled": 0,
+     "miss_gt_interp": 58.62500000000001,
+     "miss_gt_orig": 908.6750000000002
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.006260456223278544,
+     "tp_gt_interp": 23.575,
+     "tp_gt_orig": 3742.1249999999977,
+     "tp_filled": 0,
+     "miss_gt_interp": 298.1749999999999,
+     "miss_gt_orig": 3897.375000000001
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1162,
+     208,
+     0
+    ],
+    "official": [
+     1162.0,
+     208.0,
+     0.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1685,
+     64,
+     2
+    ],
+    "official": [
+     1685.0,
+     64.0,
+     2.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     47910,
+     6418,
+     176
+    ],
+    "official": [
+     47910.0,
+     6418.0,
+     176.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1283,
+     139,
+     7
+    ],
+    "official": [
+     1283.0,
+     139.0,
+     7.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     21207,
+     3955,
+     339
+    ],
+    "official": [
+     21207.0,
+     3955.0,
+     339.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1464,
+     491,
+     6
+    ],
+    "official": [
+     1464.0,
+     491.0,
+     6.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     7018,
+     1664,
+     18
+    ],
+    "official": [
+     7018.0,
+     1664.0,
+     18.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "3DMOTFormer / CenterPoint": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.027421803696328812,
+    "tp_gt_interp": 1281.4249999999997,
+    "tp_gt_orig": 45448.72499999999,
+    "tp_filled": 0,
+    "miss_gt_interp": 5939.625000000004,
+    "miss_gt_orig": 38553.54999999999
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.04023328543656495,
+     "tp_gt_interp": 35.699999999999996,
+     "tp_gt_orig": 851.625,
+     "tp_filled": 0,
+     "miss_gt_interp": 112.17499999999997,
+     "miss_gt_orig": 744.375
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0004346290712520033,
+     "tp_gt_interp": 0.39999999999999997,
+     "tp_gt_orig": 919.9250000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 43.35000000000001,
+     "miss_gt_orig": 884.3249999999997
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.027139084292545045,
+     "tp_gt_interp": 723.95,
+     "tp_gt_orig": 25951.600000000002,
+     "tp_filled": 0,
+     "miss_gt_interp": 4022.6500000000005,
+     "miss_gt_orig": 21787.10000000001
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.02809289232934553,
+     "tp_gt_interp": 24.95,
+     "tp_gt_orig": 863.175,
+     "tp_filled": 0,
+     "miss_gt_interp": 81.8,
+     "miss_gt_orig": 759.95
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.03584442230486204,
+     "tp_gt_interp": 454.22499999999997,
+     "tp_gt_orig": 12217.900000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 1324.5499999999997,
+     "miss_gt_orig": 9519.600000000002
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.010235199270917315,
+     "tp_gt_interp": 7.300000000000002,
+     "tp_gt_orig": 705.925,
+     "tp_filled": 0,
+     "miss_gt_interp": 58.5,
+     "miss_gt_orig": 925.7749999999996
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.008783243886019164,
+     "tp_gt_interp": 34.9,
+     "tp_gt_orig": 3938.575,
+     "tp_filled": 0,
+     "miss_gt_interp": 296.5999999999999,
+     "miss_gt_orig": 3932.4249999999993
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1148,
+     231,
+     1
+    ],
+    "official": [
+     1148.0,
+     231.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1789,
+     140,
+     3
+    ],
+    "official": [
+     1789.0,
+     140.0,
+     3.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     47894,
+     6936,
+     169
+    ],
+    "official": [
+     47894.0,
+     6936.0,
+     169.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1393,
+     182,
+     5
+    ],
+    "official": [
+     1393.0,
+     182.0,
+     5.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     21605,
+     4127,
+     205
+    ],
+    "official": [
+     21605.0,
+     4127.0,
+     205.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1276,
+     248,
+     1
+    ],
+    "official": [
+     1276.0,
+     248.0,
+     1.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     7023,
+     1615,
+     10
+    ],
+    "official": [
+     7023.0,
+     1615.0,
+     10.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Kalman / CenterPoint": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.02063241511585952,
+    "tp_gt_interp": 896.3499999999999,
+    "tp_gt_orig": 42547.424999999996,
+    "tp_filled": 0,
+    "miss_gt_interp": 5998.34999999999,
+    "miss_gt_orig": 37501.624999999985
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.027724283274590308,
+     "tp_gt_interp": 19.075,
+     "tp_gt_orig": 668.95,
+     "tp_filled": 0,
+     "miss_gt_interp": 107.67499999999998,
+     "miss_gt_orig": 699.0500000000001
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.00048208743860917797,
+     "tp_gt_interp": 0.40000000000000013,
+     "tp_gt_orig": 829.3249999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 40.850000000000016,
+     "miss_gt_orig": 871.8249999999999
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.021568294361803346,
+     "tp_gt_interp": 549.1249999999999,
+     "tp_gt_orig": 24910.7,
+     "tp_filled": 0,
+     "miss_gt_interp": 4065.624999999999,
+     "miss_gt_orig": 21501.924999999992
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.018250665211161903,
+     "tp_gt_interp": 13.374999999999998,
+     "tp_gt_orig": 719.4749999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 81.17499999999998,
+     "miss_gt_orig": 718.1500000000001
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.025839947352846362,
+     "tp_gt_interp": 292.5250000000001,
+     "tp_gt_orig": 11028.124999999998,
+     "tp_filled": 0,
+     "miss_gt_interp": 1342.0250000000005,
+     "miss_gt_orig": 8946.875
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.004419759846677356,
+     "tp_gt_interp": 2.825,
+     "tp_gt_orig": 636.3500000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 58.27499999999999,
+     "miss_gt_orig": 878.7999999999998
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.005041705037067464,
+     "tp_gt_interp": 19.025000000000002,
+     "tp_gt_orig": 3754.5,
+     "tp_filled": 0,
+     "miss_gt_interp": 302.72499999999985,
+     "miss_gt_orig": 3884.999999999999
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1055,
+     294,
+     2
+    ],
+    "official": [
+     1055.0,
+     294.0,
+     2.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1700,
+     105,
+     4
+    ],
+    "official": [
+     1700.0,
+     105.0,
+     4.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     48004,
+     6726,
+     435
+    ],
+    "official": [
+     48004.0,
+     6726.0,
+     435.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1346,
+     209,
+     6
+    ],
+    "official": [
+     1346.0,
+     209.0,
+     6.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     19155,
+     3411,
+     638
+    ],
+    "official": [
+     19155.0,
+     3411.0,
+     638.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1285,
+     386,
+     18
+    ],
+    "official": [
+     1285.0,
+     386.0,
+     18.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     7231,
+     1914,
+     33
+    ],
+    "official": [
+     7231.0,
+     1914.0,
+     33.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Released greedy / PCP-MV": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.01551057404371928,
+    "tp_gt_interp": 640.8499999999995,
+    "tp_gt_orig": 40676.125000000065,
+    "tp_filled": 0,
+    "miss_gt_interp": 6132.925000000004,
+    "miss_gt_orig": 37771.35000000001
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.019574662702949924,
+     "tp_gt_interp": 10.700000000000003,
+     "tp_gt_orig": 535.925,
+     "tp_filled": 0,
+     "miss_gt_interp": 103.37499999999999,
+     "miss_gt_orig": 695.2750000000002
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0006031181206839359,
+     "tp_gt_interp": 0.49999999999999994,
+     "tp_gt_orig": 828.5250000000001,
+     "tp_filled": 0,
+     "miss_gt_interp": 40.750000000000014,
+     "miss_gt_orig": 872.6249999999999
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.018835438734169953,
+     "tp_gt_interp": 476.42499999999995,
+     "tp_gt_orig": 24817.650000000005,
+     "tp_filled": 0,
+     "miss_gt_interp": 4138.325000000002,
+     "miss_gt_orig": 21594.97499999999
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.014152288606872954,
+     "tp_gt_interp": 9.925,
+     "tp_gt_orig": 691.3749999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 84.62499999999997,
+     "miss_gt_orig": 746.2499999999998
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.012819497085200075,
+     "tp_gt_interp": 125.39999999999999,
+     "tp_gt_orig": 9656.574999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 1413.0,
+     "miss_gt_orig": 9143.425
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.005056943736189021,
+     "tp_gt_interp": 2.9750000000000005,
+     "tp_gt_orig": 585.3249999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 55.775,
+     "miss_gt_orig": 871.55
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.00417403706992386,
+     "tp_gt_interp": 14.925,
+     "tp_gt_orig": 3560.75,
+     "tp_filled": 0,
+     "miss_gt_interp": 297.07500000000005,
+     "miss_gt_orig": 3847.25
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1309,
+     186,
+     5
+    ],
+    "official": [
+     1309.0,
+     186.0,
+     5.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1777,
+     170,
+     12
+    ],
+    "official": [
+     1777.0,
+     170.0,
+     12.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     49107,
+     5019,
+     310
+    ],
+    "official": [
+     49107.0,
+     5019.0,
+     310.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1572,
+     143,
+     29
+    ],
+    "official": [
+     1572.0,
+     143.0,
+     29.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     19920,
+     2906,
+     787
+    ],
+    "official": [
+     19920.0,
+     2906.0,
+     787.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1327,
+     275,
+     10
+    ],
+    "official": [
+     1327.0,
+     275.0,
+     10.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     7231,
+     1629,
+     56
+    ],
+    "official": [
+     7231.0,
+     1629.0,
+     56.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ },
+ "Kalman / PCP-MV": {
+  "arm": "I0",
+  "gt": {
+   "stats": {
+    "S_ff": NaN,
+    "S_of": 0.015568094708527104,
+    "tp_gt_interp": 644.2999999999996,
+    "tp_gt_orig": 40741.625,
+    "tp_filled": 0,
+    "miss_gt_interp": 6132.525000000001,
+    "miss_gt_orig": 37752.22500000003
+   },
+   "boot": null,
+   "n_gt": 101897,
+   "share_interpolated": 0.0787265572097314,
+   "by_class": {
+    "bicycle": {
+     "S_ff": NaN,
+     "S_of": 0.019469189089907257,
+     "tp_gt_interp": 10.600000000000005,
+     "tp_gt_orig": 533.8499999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 103.47499999999995,
+     "miss_gt_orig": 697.3500000000001
+    },
+    "bus": {
+     "S_ff": NaN,
+     "S_of": 0.0006000420029402059,
+     "tp_gt_interp": 0.49999999999999994,
+     "tp_gt_orig": 832.7749999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 40.75000000000002,
+     "miss_gt_orig": 868.3749999999999
+    },
+    "car": {
+     "S_ff": NaN,
+     "S_of": 0.01901829539503597,
+     "tp_gt_interp": 482.10000000000014,
+     "tp_gt_orig": 24867.174999999985,
+     "tp_filled": 0,
+     "miss_gt_interp": 4132.65,
+     "miss_gt_orig": 21545.450000000008
+    },
+    "motorcycle": {
+     "S_ff": NaN,
+     "S_of": 0.014894412894888978,
+     "tp_gt_interp": 10.950000000000001,
+     "tp_gt_orig": 724.2249999999997,
+     "tp_filled": 0,
+     "miss_gt_interp": 86.64999999999999,
+     "miss_gt_orig": 759.7749999999997
+    },
+    "pedestrian": {
+     "S_ff": NaN,
+     "S_of": 0.012473767421122899,
+     "tp_gt_interp": 121.70000000000003,
+     "tp_gt_orig": 9634.775,
+     "tp_filled": 0,
+     "miss_gt_interp": 1416.7,
+     "miss_gt_orig": 9165.224999999997
+    },
+    "trailer": {
+     "S_ff": NaN,
+     "S_of": 0.005062968005445883,
+     "tp_gt_interp": 2.975,
+     "tp_gt_orig": 584.6249999999999,
+     "tp_filled": 0,
+     "miss_gt_interp": 55.775,
+     "miss_gt_orig": 872.25
+    },
+    "truck": {
+     "S_ff": NaN,
+     "S_of": 0.004323018151089136,
+     "tp_gt_interp": 15.475000000000005,
+     "tp_gt_orig": 3564.2000000000007,
+     "tp_filled": 0,
+     "miss_gt_interp": 296.52500000000003,
+     "miss_gt_orig": 3843.8
+    }
+   }
+  },
+  "validation": {
+   "bicycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1315,
+     187,
+     4
+    ],
+    "official": [
+     1315.0,
+     187.0,
+     4.0
+    ],
+    "ok": true
+   },
+   "bus": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1776,
+     171,
+     20
+    ],
+    "official": [
+     1776.0,
+     171.0,
+     20.0
+    ],
+    "ok": true
+   },
+   "car": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     49104,
+     5277,
+     398
+    ],
+    "official": [
+     49104.0,
+     5277.0,
+     398.0
+    ],
+    "ok": true
+   },
+   "motorcycle": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1570,
+     106,
+     10
+    ],
+    "official": [
+     1570.0,
+     106.0,
+     10.0
+    ],
+    "ok": true
+   },
+   "pedestrian": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     19918,
+     2836,
+     723
+    ],
+    "official": [
+     19918.0,
+     2836.0,
+     723.0
+    ],
+    "ok": true
+   },
+   "trailer": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     1322,
+     282,
+     9
+    ],
+    "official": [
+     1322.0,
+     282.0,
+     9.0
+    ],
+    "ok": true
+   },
+   "truck": {
+    "amota_absdiff": 0.0,
+    "best_counts": [
+     7225,
+     1592,
+     78
+    ],
+    "official": [
+     7225.0,
+     1592.0,
+     78.0
+    ],
+    "ok": true
+   }
+  },
+  "validated": true,
+  "pooled": {
+   "n": 0,
+   "Q1": 0.0,
+   "Q2": NaN,
+   "Q3": NaN,
+   "near_unweighted": 0.0
+  },
+  "boot": null,
+  "by_class": {},
+  "by_wbin": {
+   "0": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(0,.25]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.25,.5]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.5,.75]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   },
+   "(.75,1]": {
+    "n": 0,
+    "Q1": 0.0,
+    "Q2": NaN,
+    "Q3": NaN,
+    "near_unweighted": 0.0
+   }
+  }
+ }
+}

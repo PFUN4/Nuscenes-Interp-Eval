@@ -1,5 +1,5 @@
 {
- "checked": 229,
+ "checked": 273,
  "failed": 0,
  "entries": [
   {
@@ -1146,6 +1146,226 @@
    "written": "+12.89",
    "derived": 12.885119570462024,
    "source": "E6 both max"
+  },
+  {
+   "written": "7.9",
+   "derived": 7.87265572097314,
+   "source": "E4 GT interpolated share"
+  },
+  {
+   "written": "40",
+   "derived": 39.61123766135155,
+   "source": "E4 S_ff CP min"
+  },
+  {
+   "written": "58",
+   "derived": 57.68469154607768,
+   "source": "E4 S_ff CP max"
+  },
+  {
+   "written": "46",
+   "derived": 46.39855749106484,
+   "source": "E4 S_ff PCP min"
+  },
+  {
+   "written": "47",
+   "derived": 47.001296099917504,
+   "source": "E4 PCP max"
+  },
+  {
+   "written": "1.5",
+   "derived": 1.5474840361089095,
+   "source": "E4 S_of min"
+  },
+  {
+   "written": "3.9",
+   "derived": 3.877163280556385,
+   "source": "E4 S_of max"
+  },
+  {
+   "written": "20",
+   "derived": 20,
+   "source": "E4 H4 Holm"
+  },
+  {
+   "written": "21",
+   "derived": 21,
+   "source": "E4 family"
+  },
+  {
+   "written": "593",
+   "derived": 593,
+   "source": "E4 ST SP filled"
+  },
+  {
+   "written": "10",
+   "derived": 10.355847688123305,
+   "source": "E4 cam min"
+  },
+  {
+   "written": "25",
+   "derived": 24.518388791593704,
+   "source": "E4 cam max"
+  },
+  {
+   "written": "8",
+   "derived": 7.8326996197718755,
+   "source": "E1 cam Q2 min"
+  },
+  {
+   "written": "54",
+   "derived": 53.50295758694447,
+   "source": "E1 cam Q2 max"
+  },
+  {
+   "written": "10",
+   "derived": 10,
+   "source": "E1 cam H1 count"
+  },
+  {
+   "written": "0.58",
+   "derived": 0.5837694598119838,
+   "source": "E5a MD radial"
+  },
+  {
+   "written": "0.42",
+   "derived": 0.42164472341395076,
+   "source": "E5a SP radial"
+  },
+  {
+   "written": "0.11",
+   "derived": 0.11338434535138599,
+   "source": "E5a CP radial"
+  },
+  {
+   "written": "0.85",
+   "derived": 0.8490028184711694,
+   "source": "E5 sigma_add MD"
+  },
+  {
+   "written": "0.60",
+   "derived": 0.6020957872556072,
+   "source": "E5 sigma_add SP"
+  },
+  {
+   "written": "+1.56",
+   "derived": 1.557909560287115,
+   "source": "E5 PUB 0"
+  },
+  {
+   "written": "+3.58",
+   "derived": 3.5808965859119013,
+   "source": "E5 PUB 1"
+  },
+  {
+   "written": "+2.55",
+   "derived": 2.546705502678371,
+   "source": "E5 PUB 0.5"
+  },
+  {
+   "written": "+0.87",
+   "derived": 0.8726355304146978,
+   "source": "E5 KF 0"
+  },
+  {
+   "written": "+1.21",
+   "derived": 1.2070389516419837,
+   "source": "E5 KF 1"
+  },
+  {
+   "written": "+1.33",
+   "derived": 1.3345620521902788,
+   "source": "E5 KF 0.5"
+  },
+  {
+   "written": "-2.29",
+   "derived": -2.2912245124835673,
+   "source": "E5 KF 2"
+  },
+  {
+   "written": "-3.04",
+   "derived": -3.041405022063237,
+   "source": ""
+  },
+  {
+   "written": "-1.38",
+   "derived": -1.3828279611491059,
+   "source": ""
+  },
+  {
+   "written": "8",
+   "derived": 8,
+   "source": "E5 Holm family"
+  },
+  {
+   "written": "2.02",
+   "derived": 2.0229870256247864,
+   "source": "E5 PUB s1 contrast"
+  },
+  {
+   "written": "1.39",
+   "derived": 1.386388530672683,
+   "source": ""
+  },
+  {
+   "written": "2.79",
+   "derived": 2.788636700158755,
+   "source": ""
+  },
+  {
+   "written": "twelve",
+   "derived": 12,
+   "source": "E3 camera submissions"
+  },
+  {
+   "written": "eight",
+   "derived": 8,
+   "source": "E3 camera excl 0"
+  },
+  {
+   "written": "eight",
+   "derived": 8,
+   "source": "E3 camera holds"
+  },
+  {
+   "written": "four",
+   "derived": 4,
+   "source": "E3 camera still include 0"
+  },
+  {
+   "written": "-1.53",
+   "derived": -1.5318089290296335,
+   "source": "E3 MC MD cor"
+  },
+  {
+   "written": "-1.90",
+   "derived": -1.9031171717143103,
+   "source": "E3 MC MD off"
+  },
+  {
+   "written": "-1.82",
+   "derived": -1.8247988052086441,
+   "source": "E3 KF SP cor"
+  },
+  {
+   "written": "-1.95",
+   "derived": -1.9459322625968554,
+   "source": "E3 KF SP off"
+  },
+  {
+   "written": "-0.03",
+   "derived": -0.028289159320770807,
+   "source": "E3 cam diff min"
+  },
+  {
+   "written": "+0.48",
+   "derived": 0.479621167994118,
+   "source": "E3 cam diff max"
+  },
+  {
+   "written": "0",
+   "derived": 0,
+   "source": "E3 cam diff intervals excl 0"
   }
  ],
  "external": {

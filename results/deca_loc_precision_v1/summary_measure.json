@@ -1,0 +1,338 @@
+{
+ "PCP-MV": {
+  "by_class": {
+   "bicycle": {
+    "n": 1393,
+    "median_abs": 0.15421442849842448,
+    "mean_abs": 0.2164498885351291,
+    "median_radial": 0.09693508486265687,
+    "median_tangential": 0.07895671622619496,
+    "mean_radial": 0.154678280770744,
+    "mean_tangential": 0.11695876022160384,
+    "share_over_1m": 0.01866475233309404
+   },
+   "bus": {
+    "n": 1845,
+    "median_abs": 0.30050387023605385,
+    "mean_abs": 0.42275439121862535,
+    "median_radial": 0.231351885670299,
+    "median_tangential": 0.12436075077177385,
+    "mean_radial": 0.3345372448167993,
+    "mean_tangential": 0.18858549512444678,
+    "share_over_1m": 0.07804878048780488
+   },
+   "car": {
+    "n": 50600,
+    "median_abs": 0.17257535015086942,
+    "mean_abs": 0.24654897923835084,
+    "median_radial": 0.1129427834346812,
+    "median_tangential": 0.08342043982090677,
+    "mean_radial": 0.1779374083519958,
+    "mean_tangential": 0.13199802021963733,
+    "share_over_1m": 0.026778656126482215
+   },
+   "motorcycle": {
+    "n": 1606,
+    "median_abs": 0.1767065403022124,
+    "mean_abs": 0.24782072347387135,
+    "median_radial": 0.12340939169167112,
+    "median_tangential": 0.07668813620447992,
+    "mean_radial": 0.19400845375671047,
+    "mean_tangential": 0.11241927515486108,
+    "share_over_1m": 0.0186799501867995
+   },
+   "pedestrian": {
+    "n": 21514,
+    "median_abs": 0.11598596994619892,
+    "mean_abs": 0.16574095520584747,
+    "median_radial": 0.07062050407560781,
+    "median_tangential": 0.0646307678180353,
+    "mean_radial": 0.11069887828008163,
+    "mean_tangential": 0.10043874862758281,
+    "share_over_1m": 0.020172910662824207
+   },
+   "trailer": {
+    "n": 1641,
+    "median_abs": 0.4765049570693712,
+    "mean_abs": 0.597310173633271,
+    "median_radial": 0.2599524746272531,
+    "median_tangential": 0.26013681363663227,
+    "mean_radial": 0.3930314933142408,
+    "mean_tangential": 0.37188307001298393,
+    "share_over_1m": 0.18951858622790982
+   },
+   "truck": {
+    "n": 7987,
+    "median_abs": 0.26370245125905933,
+    "mean_abs": 0.3839319883338992,
+    "median_radial": 0.17132363875021367,
+    "median_tangential": 0.1363734879244905,
+    "mean_radial": 0.27656737442541746,
+    "mean_tangential": 0.21149344387669067,
+    "share_over_1m": 0.075122073369225
+   }
+  },
+  "pooled": {
+   "n": 86586,
+   "median_abs": 0.1633641866388125,
+   "mean_abs": 0.2490850330762599,
+   "median_radial": 0.10498004446734281,
+   "median_tangential": 0.08252522347541669,
+   "mean_radial": 0.17766593292826854,
+   "mean_tangential": 0.13663648237144463,
+   "share_over_1m": 0.03349271244773982
+  }
+ },
+ "CenterPoint": {
+  "by_class": {
+   "bicycle": {
+    "n": 1591,
+    "median_abs": 0.16007642414749362,
+    "mean_abs": 0.2540321615261432,
+    "median_radial": 0.10144048365594074,
+    "median_tangential": 0.08506495291216407,
+    "mean_radial": 0.17491826972371424,
+    "mean_tangential": 0.14720668058212918,
+    "share_over_1m": 0.03771213073538655
+   },
+   "bus": {
+    "n": 1843,
+    "median_abs": 0.3031052494026608,
+    "mean_abs": 0.4255504925758171,
+    "median_radial": 0.2124756765567554,
+    "median_tangential": 0.13300776825648683,
+    "mean_radial": 0.33275161776828416,
+    "mean_tangential": 0.1985335808368507,
+    "share_over_1m": 0.08844275637547477
+   },
+   "car": {
+    "n": 50982,
+    "median_abs": 0.18792621014346816,
+    "mean_abs": 0.27852802514882463,
+    "median_radial": 0.12348913373902284,
+    "median_tangential": 0.09081273672042926,
+    "mean_radial": 0.19175361181029124,
+    "mean_tangential": 0.15980486136892125,
+    "share_over_1m": 0.039621827311600175
+   },
+   "motorcycle": {
+    "n": 1641,
+    "median_abs": 0.19080257230145592,
+    "mean_abs": 0.29412730335403864,
+    "median_radial": 0.12816158446227152,
+    "median_tangential": 0.08752847372691851,
+    "mean_radial": 0.21652733504235652,
+    "mean_tangential": 0.15121699077222353,
+    "share_over_1m": 0.03473491773308958
+   },
+   "pedestrian": {
+    "n": 22747,
+    "median_abs": 0.12417408462967354,
+    "mean_abs": 0.19954470690106307,
+    "median_radial": 0.07557697747462903,
+    "median_tangential": 0.07011645556340163,
+    "mean_radial": 0.13242744537290577,
+    "mean_tangential": 0.12184755869737351,
+    "share_over_1m": 0.0355211676265002
+   },
+   "trailer": {
+    "n": 1741,
+    "median_abs": 0.5367860651112641,
+    "mean_abs": 0.6346357046997534,
+    "median_radial": 0.3581158231624862,
+    "median_tangential": 0.2623772571801618,
+    "mean_radial": 0.4284455953060277,
+    "mean_tangential": 0.38581021237616975,
+    "share_over_1m": 0.20505456634118321
+   },
+   "truck": {
+    "n": 8136,
+    "median_abs": 0.2651884410107058,
+    "mean_abs": 0.3920213547821769,
+    "median_radial": 0.1808789533755143,
+    "median_tangential": 0.13320903804119216,
+    "mean_radial": 0.2836123742694606,
+    "mean_tangential": 0.21329668060452311,
+    "share_over_1m": 0.08112094395280237
+   }
+  },
+  "pooled": {
+   "n": 88681,
+   "median_abs": 0.1761970272987075,
+   "mean_abs": 0.27857673415968714,
+   "median_radial": 0.11338434535138599,
+   "median_tangential": 0.08924054188565134,
+   "mean_radial": 0.1926972108024917,
+   "mean_tangential": 0.15983317208072206,
+   "share_over_1m": 0.046515037042884046
+  }
+ },
+ "MonoDIS": {
+  "by_class": {
+   "bicycle": {
+    "n": 1308,
+    "median_abs": 0.7426231000183795,
+    "mean_abs": 0.838651234089999,
+    "median_radial": 0.6484749229606463,
+    "median_tangential": 0.10763159833209708,
+    "mean_radial": 0.7601042679592475,
+    "mean_tangential": 0.21020709761846804,
+    "share_over_1m": 0.367737003058104
+   },
+   "bus": {
+    "n": 1317,
+    "median_abs": 0.9076278035011953,
+    "mean_abs": 0.9442482103630917,
+    "median_radial": 0.7653608594308913,
+    "median_tangential": 0.17712721520597396,
+    "mean_radial": 0.825840208945429,
+    "mean_tangential": 0.296338514502983,
+    "share_over_1m": 0.43583902809415337
+   },
+   "car": {
+    "n": 43596,
+    "median_abs": 0.6432172786864927,
+    "mean_abs": 0.7621034778427814,
+    "median_radial": 0.5554480037527598,
+    "median_tangential": 0.1130941408743386,
+    "mean_radial": 0.676333685178955,
+    "mean_tangential": 0.21712353611630986,
+    "share_over_1m": 0.30573905862923206
+   },
+   "motorcycle": {
+    "n": 1354,
+    "median_abs": 0.7834228039813598,
+    "mean_abs": 0.873078786401023,
+    "median_radial": 0.6979594663600237,
+    "median_tangential": 0.1266809569341369,
+    "mean_radial": 0.781370508677464,
+    "mean_tangential": 0.23693616857312372,
+    "share_over_1m": 0.38995568685376664
+   },
+   "pedestrian": {
+    "n": 16413,
+    "median_abs": 0.6903054596691248,
+    "mean_abs": 0.8065920017853268,
+    "median_radial": 0.5840637769157948,
+    "median_tangential": 0.09970451991635892,
+    "mean_radial": 0.7065797896921214,
+    "mean_tangential": 0.23368958077040689,
+    "share_over_1m": 0.34192408456711143
+   },
+   "trailer": {
+    "n": 838,
+    "median_abs": 1.1998899693143714,
+    "mean_abs": 1.195737175434369,
+    "median_radial": 0.8548776974359372,
+    "median_tangential": 0.5218984746677311,
+    "mean_radial": 0.8848568191242594,
+    "mean_tangential": 0.6227506779656617,
+    "share_over_1m": 0.6539379474940334
+   },
+   "truck": {
+    "n": 5827,
+    "median_abs": 0.8529134582363432,
+    "mean_abs": 0.9141831512446826,
+    "median_radial": 0.6993829059379502,
+    "median_tangential": 0.18538350324644998,
+    "mean_radial": 0.7824842387422903,
+    "mean_tangential": 0.31400880849857815,
+    "share_over_1m": 0.4168525828041874
+   }
+  },
+  "pooled": {
+   "n": 70653,
+   "median_abs": 0.6889374884884962,
+   "mean_abs": 0.7970632542804712,
+   "median_radial": 0.5837694598119838,
+   "median_tangential": 0.11705647478248432,
+   "mean_radial": 0.7009384839607246,
+   "mean_tangential": 0.23550166934880568,
+   "share_over_1m": 0.33262564930010047
+  }
+ },
+ "StreamPETR": {
+  "by_class": {
+   "bicycle": {
+    "n": 1567,
+    "median_abs": 0.5267979966967102,
+    "mean_abs": 0.6600611594655303,
+    "median_radial": 0.41535319212172245,
+    "median_tangential": 0.11945241329986578,
+    "mean_radial": 0.5696648324939168,
+    "mean_tangential": 0.21075693560026923,
+    "share_over_1m": 0.23803446075303128
+   },
+   "bus": {
+    "n": 1817,
+    "median_abs": 0.7533773016950919,
+    "mean_abs": 0.8408998838725452,
+    "median_radial": 0.6457031696776826,
+    "median_tangential": 0.15816933110757736,
+    "mean_radial": 0.7489669684046629,
+    "mean_tangential": 0.24833641532077466,
+    "share_over_1m": 0.37424325811777653
+   },
+   "car": {
+    "n": 50703,
+    "median_abs": 0.4274479677211317,
+    "mean_abs": 0.595077725180818,
+    "median_radial": 0.3634114705022023,
+    "median_tangential": 0.10545283783823246,
+    "mean_radial": 0.5242476053282259,
+    "mean_tangential": 0.1827636102254073,
+    "share_over_1m": 0.20357769757213576
+   },
+   "motorcycle": {
+    "n": 1626,
+    "median_abs": 0.5720476079923784,
+    "mean_abs": 0.722942163728805,
+    "median_radial": 0.48852575024044453,
+    "median_tangential": 0.14946793013693385,
+    "mean_radial": 0.632986324595378,
+    "mean_tangential": 0.23484603854887864,
+    "share_over_1m": 0.27060270602706027
+   },
+   "pedestrian": {
+    "n": 21284,
+    "median_abs": 0.6547140320153775,
+    "mean_abs": 0.7777440331782086,
+    "median_radial": 0.5136760696078444,
+    "median_tangential": 0.17013022583721968,
+    "mean_radial": 0.6511580918561526,
+    "mean_tangential": 0.2895860784902215,
+    "share_over_1m": 0.31634091336215
+   },
+   "trailer": {
+    "n": 1642,
+    "median_abs": 0.9830118358331379,
+    "mean_abs": 1.0216639070601035,
+    "median_radial": 0.6506451533518807,
+    "median_tangential": 0.40071999568283306,
+    "mean_radial": 0.7439838344225767,
+    "mean_tangential": 0.548573336333947,
+    "share_over_1m": 0.49147381242387334
+   },
+   "truck": {
+    "n": 8152,
+    "median_abs": 0.619505444260315,
+    "mean_abs": 0.7495643066027178,
+    "median_radial": 0.5008972555498714,
+    "median_tangential": 0.15441349932368986,
+    "mean_radial": 0.6478462257029421,
+    "mean_tangential": 0.2525882224380674,
+    "share_over_1m": 0.30691854759568205
+   }
+  },
+  "pooled": {
+   "n": 86791,
+   "median_abs": 0.5164120305052178,
+   "mean_abs": 0.6711696506426703,
+   "median_radial": 0.42164472341395076,
+   "median_tangential": 0.12652969724731256,
+   "mean_radial": 0.5786983971376869,
+   "mean_tangential": 0.22529309576827214,
+   "share_over_1m": 0.25183486767061103
+  }
+ }
+}

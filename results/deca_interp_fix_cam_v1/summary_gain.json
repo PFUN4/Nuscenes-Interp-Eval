@@ -1,0 +1,86 @@
+{
+ "PUB_MD": {
+  "official": 0.810833910986485,
+  "corrected": 0.8378024992391673,
+  "official_ped": 4.653711364488075,
+  "corrected_ped": 4.64349039709257,
+  "I0_harness_checked": true
+ },
+ "KF_MD": {
+  "official": -0.7973997879877555,
+  "corrected": -0.8163032241178687,
+  "official_ped": 3.838146940118259,
+  "corrected_ped": 3.8595117661156113,
+  "I0_harness_checked": true
+ },
+ "FP_MD": {
+  "official": 0.47051804148534515,
+  "corrected": 0.4422288821645708,
+  "official_ped": 1.5372481151889605,
+  "corrected_ped": 1.6451244518349561,
+  "I0_harness_checked": true
+ },
+ "PM_MD": {
+  "official": 0.03482977775954055,
+  "corrected": 0.10734475885845285,
+  "official_ped": 0.1620565982229205,
+  "corrected_ped": 0.3438435871016443,
+  "I0_harness_checked": true
+ },
+ "MC_MD": {
+  "official": -1.9031171717143103,
+  "corrected": -1.5318089290296335,
+  "official_ped": 0.6374803788866401,
+  "corrected_ped": 0.6379769871119045,
+  "I0_harness_checked": true
+ },
+ "ST_MD": {
+  "official": -0.1872206418904625,
+  "corrected": -0.05933981488869833,
+  "official_ped": 0.003326931310027037,
+  "corrected_ped": -0.0015738306359036613,
+  "I0_harness_checked": true
+ },
+ "PUB_SP": {
+  "official": -0.9683912513729638,
+  "corrected": -0.8425875605804549,
+  "official_ped": -0.513822008356063,
+  "corrected_ped": -0.43751509858830917,
+  "I0_harness_checked": true
+ },
+ "KF_SP": {
+  "official": -1.9459322625968554,
+  "corrected": -1.8247988052086512,
+  "official_ped": -2.520703071616487,
+  "corrected_ped": -2.711810640664447,
+  "I0_harness_checked": true
+ },
+ "FP_SP": {
+  "official": 0.49742059038026554,
+  "corrected": 0.7020559735680791,
+  "official_ped": 0.8438258062664517,
+  "corrected_ped": 1.4271987895010496,
+  "I0_harness_checked": true
+ },
+ "PM_SP": {
+  "official": 0.37038448536767987,
+  "corrected": 0.3767569041300831,
+  "official_ped": 0.241529169311272,
+  "corrected_ped": 0.5787902441771187,
+  "I0_harness_checked": true
+ },
+ "MC_SP": {
+  "official": 0.4469957711103163,
+  "corrected": 0.9266169391044556,
+  "official_ped": 0.5974321900360402,
+  "corrected_ped": 0.8149388870390406,
+  "I0_harness_checked": true
+ },
+ "ST_SP": {
+  "official": -0.04248209061418606,
+  "corrected": -0.03439052954889377,
+  "official_ped": 0.00259794620397491,
+  "corrected_ped": 0.00044811471362482536,
+  "I0_harness_checked": true
+ }
+}
